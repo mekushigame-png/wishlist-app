@@ -531,6 +531,11 @@ const handleUpdate = async () => {
                       </div>
 
                       <div
+                        className="text-sm text-gray-600 mt-1">
+                        価格: {item.price}
+                      </div>
+
+                      <div
                         className={`text-xs px-2 py-1 rounded-full inline-block ${getPriorityColor(item.priority)}`}
                       >
                         P{item.priority}
